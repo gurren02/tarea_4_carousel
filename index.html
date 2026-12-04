@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 4 - carousel</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="movil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+    <a href="#" class="btn_subir"><i class="icono_flecha fa-solid fa-circle-arrow-up"></i></a>
+    <section class="contenedor_barra" id="subir">
+        <nav class="barra_navegacion ancho margen">
+            <div class="logo_barra">
+                <img src="imagenes/image.png" alt="">
+            </div>
+            <i class="icono_menu fa-solid fa-bars" id="iconomenu"></i>
+            <ul class="ac_barra" id="cajamenu">
+                <li><a href="#">Home<i class="fa-solid fa-angle-down"></i></a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Feature</a></li>
+                <li><a href="#">Team</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#" class="btn_busqueda"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+                <li><a href="#" class="btn_sb">Submit listing</a></li>
+            </ul>
+        </nav>
+    </section>
+    <section class="interes_seccion ancho margen">
+        <div class="contenedor_servicio">
+            <div class="barra_naranjal"></div>
+            <h2>OUR SERVICE
+            </h2>
+        </div>
+        <article class="contenedor_interes">
+            <div class="interes_titulo">
+                <h1>We are interested for your</h1>
+            </div>
+            <div class="interes_texto">
+                <p>Properties designed for living, including single-family homes, condominiums,
+                    townhouses, duplexes, triplexes, vacation homes, and mobile homes.Buildings
+                    used for business purposes, including office buildings, retail shops, shopping
+                    centers, restaurants, and hotels/hospitality.</p>
+            </div>
+        </article>
+    </section>
+    <section id="carousel" class="contenedor_carousel ancho">
+        <div id="slide-container">
+            <article class="slide" data-slideIndex="0">
+                <figure><img src="imagenes/foto1.jpg" alt=""></figure>
+                <br>
+                <h2>Home Sold and Design</h2>
+                <br>
+                <p>It was popularised in the 1960s with the release
+                    of Letraset sheets.</p>
+                <br>
+                <a href="#" class="btn_leer">READ MORE
+                    <div class="barra_naranja"></div>
+                </a>
+                <br><br>
+            </article>
+            <article class="slide" data-slideIndex="1">
+                <figure><img src="imagenes/foto2.jpg" alt=""></figure>
+                <br>
+                <h2>Home Sold and Design</h2>
+                <br>
+                <p>It was popularised in the 1960s with the release
+                    of Letraset sheets.</p>
+                <br>
+                <a href="#" class="btn_leer">READ MORE
+                    <div class="barra_naranja"></div>
+                </a>
+                <br><br>
+            </article>
+            <article class="slide" data-slideIndex="2">
+                <figure><img src="imagenes/foto3.jpg" alt=""></figure>
+                <br>
+                <h2>Buy A Home Property</h2>
+                <br>
+                <p>It was popularised in the 1960s with the release
+                    of Letraset sheets.</p>
+                <br>
+                <a href="#" class="btn_leer">READ MORE
+                    <div class="barra_naranja"></div>
+                </a>
+                <br><br>
+            </article>
+            <article class="slide" data-slideIndex="3">
+                <figure><img src="imagenes/foto4.jpg" alt=""></figure>
+                <br>
+                <h2>Sold A Home Property</h2>
+                <br>
+                <p>
+                    It was popularised in the 1960s with the release
+                    of Letraset sheets.</p>
+                <br>
+                <a href="#" class="btn_leer">READ MORE
+                    <div class="barra_naranja"></div>
+                </a>
+                <br><br>
+            </article>
+            <article class="slide" data-slideIndex="4">
+                <figure><img src="imagenes/foto5.jpg" alt=""></figure>
+                <br>
+                <h2>Home Service and Sold.</h2>
+                <br>
+                <p>
+                    It was popularised in the 1960s with the release
+                    of Letraset sheets</p>
+                <br>
+                <a href="#" class="btn_leer">READ MORE
+                    <div class="barra_naranja"></div>
+                </a>
+                <br><br>
+            </article>
+            <article class="slide" data-slideIndex="5">
+                <figure><img src="imagenes/foto6.jpg" alt=""></figure>
+                <br>
+                <h2>Home Sold and Design</h2>
+                <br>
+                <p>It was popularised in the 1960s with the release
+                    of Letraset sheets.</p>
+                <br>
+                <a href="#" class="btn_leer">READ MORE
+                    <div class="barra_naranja"></div>
+                </a>
+                <br><br>
+            </article>
+        </div>
+
+        <div class="slide-indicators">
+            <div class="slide-indicator active"></div>
+            <div class="slide-indicator"></div>
+        </div>
+
+    </section>
+    <script src="carousel.js"></script>
+    <script>
+        $('#iconomenu').click(function () {
+            $('#cajamenu').slideToggle();
+        });
+    </script>
+</body>
+
+</html>
