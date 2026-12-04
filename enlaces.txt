@@ -1,0 +1,5 @@
+Repositorio en Github:
+https://github.com/gurren02/tarea_4_carousel
+
+Despliege en la en web:
+https://gurren02.github.io/tarea_4_carousel/
